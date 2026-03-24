@@ -1,0 +1,17 @@
+{
+  "name": "Bebekko Study",
+  "short_name": "Bebekko",
+  "description": "A gamified study tracker for Security+",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF2F8",
+  "theme_color": "#EC4899",
+  "icons": [
+    {
+      "src": "/bebekko-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
