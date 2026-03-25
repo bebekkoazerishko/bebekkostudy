@@ -10,7 +10,7 @@ const JUMPSTART_COMPLETED_NODES = [
 ];
 
 const JUMPSTART_REWARDED_UNITS = ["t1-u1", "t1-u2", "t1-u3", "t1-u4", "t1-u5"];
-const JUMPSTART_COINS = 5120;
+const JUMPSTART_COINS = 0;
 
 export const useAppStore = create(
   persist(
@@ -133,7 +133,7 @@ export const useAppStore = create(
         }),
     }),
     {
-      name: 'bebekko-app-storage-jumpstart',
+      name: 'bebekko-app-storage-zero',
     }
   )
 )

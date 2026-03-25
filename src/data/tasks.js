@@ -354,6 +354,6 @@ export const shopItems = [
   { id: 'dm_5k', title: '5,000 HUF dm Voucher', cost: 4000, icon: 'ShoppingBag', color: '#1D4ED8', rebuyable: true },
   { id: 'dm_10k', title: '10,000 HUF dm Voucher', cost: 7500, icon: 'Gift', color: '#0369A1', rebuyable: true },
   { id: 'primark_s', title: '20,000 HUF Primark Voucher', cost: 14000, icon: 'Shirt', color: '#06B6D4', rebuyable: true },
-  { id: 'primark_l', title: '40,000 HUF Primark Voucher', cost: 24000, icon: 'Crown', color: '#EAB308', rebuyable: false },
-  { id: 'treadmill', title: 'Walking Treadmill', cost: 30000, icon: 'Flame', color: '#DC2626', rebuyable: false },
+  { id: 'primark_l', title: '40,000 HUF Primark Voucher', cost: 20000, icon: 'Crown', color: '#EAB308', rebuyable: false },
+  { id: 'treadmill', title: 'Walking Treadmill', cost: 25000, icon: 'Flame', color: '#DC2626', rebuyable: false },
 ];
